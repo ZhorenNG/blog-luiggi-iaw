@@ -110,7 +110,7 @@ Elegiría *serverless* en aplicaciones con **tráfico impredecible o intermitent
 
 ## 4. Diagrama y apoyo visual
 
-![Esquema animado de ejecución serverless orientada a eventos con FaaS y BaaS]({{ '/assets/images/diagrama-serverless.gif' | relative_url }})
+![Diagrama]({{ '/assets/images/diagrama-serverless.gif' | relative_url }})
 
 *Flujo completo de una petición en arquitectura serverless: el cliente o evento activa el disparador cloud, este invoca bajo demanda la función FaaS, que interactúa con servicios BaaS para persistir datos y devuelve la respuesta en formato JSON.*
 
