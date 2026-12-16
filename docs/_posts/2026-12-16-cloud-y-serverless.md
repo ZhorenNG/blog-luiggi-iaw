@@ -120,7 +120,7 @@ Elegiría *serverless* en aplicaciones con **tráfico impredecible o intermitent
 
 * **Título:** *¿Qué es AWS Lambda? ¿Cómo funciona AWS Lambda? Para principiantes y en español*
 * **Canal:** CodingMX
-* **Duración:** **4:01 minutos** (cumple el máximo de 5 minutos)
+* **Duración:** **4:01 minutos**
 * **Qué aporta y qué refuerza:** El vídeo refuerza de forma visual y sencilla el funcionamiento real de una plataforma FaaS concreta (AWS Lambda). Destaca tres ideas clave de este artículo: la ejecución paralela y automática ante cada evento sin gestionar servidores, el cálculo de costes basado únicamente en tiempo de ejecución y memoria (junto con la capa gratuita) y ejemplos prácticos reales de integración con servicios BaaS como S3, SNS y DynamoDB.
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1.5rem 0;">
