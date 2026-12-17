@@ -1,10 +1,10 @@
 ---
 layout: post
 title: "Cloud y Serverless: ejecutar código en la nube sin gestionar servidores"
-subtitle: "Bloque 5 (Parte 1/3) · Computación en la nube, FaaS, BaaS y arquitectura con funciones gestionadas"
+subtitle: "Computación en la nube, FaaS, BaaS y arquitectura con funciones gestionadas"
 date: 2026-12-16
 author: "Luiggi Neyra"
-categories: [IAW, Bloque-5, Cloud]
+categories: [IAW, Cloud]
 tags: [cloud, serverless, faas, baas, aws-lambda, cloudflare-workers]
 ---
 
@@ -16,7 +16,7 @@ tags: [cloud, serverless, faas, baas, aws-lambda, cloudflare-workers]
 
 Hasta hace pocos años, desplegar una aplicación web implicaba comprar o alquilar un servidor físico o virtual, instalar el sistema operativo, configurar el servidor web, aplicar parches de seguridad y dimensionar recursos pensando en los picos máximos de tráfico. Este enfoque tradicional genera costes fijos incluso cuando nadie está utilizando la aplicación.
 
-Dentro del **Bloque 5 (Nube, gateways y seguridad)** del proyecto, este primer artículo analiza cómo la computación en la nube y el modelo **serverless** transforman la forma en que ejecutamos aplicaciones modernas. A partir de esta base, veremos después cómo organizar y repartir las peticiones hacia nuestras funciones mediante un [Proxy Inverso y API Gateway (artículo de Dario Wallner)](URL_POST_DARIO) y cómo proteger cada recurso aplicando [Autenticación y Autorización (artículo de David Portillo)](URL_POST_DAVID).
+Dentro del **Cloud, Serverless** del proyecto, este primer artículo analiza cómo la computación en la nube y el modelo **serverless** transforman la forma en que ejecutamos aplicaciones modernas. A partir de esta base, veremos después cómo organizar y repartir las peticiones hacia nuestras funciones mediante un [Proxy Inverso y API Gateway (artículo de Dario Wallner)](URL_POST_DARIO) y cómo proteger cada recurso aplicando [Autenticación y Autorización (artículo de David Portillo)](URL_POST_DAVID).
 
 ---
 
@@ -110,7 +110,10 @@ Elegiría *serverless* en aplicaciones con **tráfico impredecible o intermitent
 
 ## 4. Diagrama y apoyo visual
 
-![Diagrama]({{ '/assets/images/diagrama-serverless.gif' | relative_url }})
+<video autoplay loop muted playsinline style="width: 100%; height: auto; display: block; pointer-events: none; border-radius: 8px;">
+  <source src="{{ '/assets/images/alumno_A.mp4' | relative_url }}" type="video/mp4">
+</video>
+
 
 *Flujo completo de una petición en arquitectura serverless: el cliente o evento activa el disparador cloud, este invoca bajo demanda la función FaaS, que interactúa con servicios BaaS para persistir datos y devuelve la respuesta en formato JSON.*
 
@@ -133,7 +136,7 @@ Elegiría *serverless* en aplicaciones con **tráfico impredecible o intermitent
   </iframe>
 </div>
 
-*Si no carga el reproductor, puedes verlo directamente en [YouTube](https://www.youtube.com/watch?v=1OHLtQHGM_k).*
+*Si no carga el reproductor, puedes verlo aqui directamente [YouTube](https://www.youtube.com/watch?v=1OHLtQHGM_k).*
 ---
 
 ## 6. Referencias y artículos del equipo
