@@ -1,0 +1,111 @@
+---
+---
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap');
+@import "minima";
+
+/* ===== COLORES (cámbialos aquí si quieres otro estilo) ===== */
+:root {
+  --fondo-pagina: #f1f5f9;      /* Gris azulado suave de fondo */
+  --fondo-tarjeta: #ffffff;     /* Fondo blanco para el contenido */
+  --texto-principal: #1e293b;   /* Gris oscuro cómodo para leer */
+  --color-acento: #2563eb;      /* Azul moderno para títulos y enlaces */
+  --color-titulo: #0f172a;      /* Azul muy oscuro para el título principal */
+}
+
+/* ===== FONDO Y LETRA GENERAL ===== */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--fondo-pagina);
+  color: var(--texto-principal);
+  line-height: 1.75;
+}
+
+/* ===== CABECERA SUPERIOR ===== */
+.site-header {
+  background-color: #0f172a;
+  border-top: 4px solid var(--color-acento);
+  border-bottom: none;
+}
+
+.site-title, .site-title:visited, .site-nav .page-link {
+  color: #f8fafc !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+}
+
+/* ===== TARJETA CENTRAL DEL ARTÍCULO ===== */
+.page-content .wrapper {
+  background-color: var(--fondo-tarjeta);
+  padding: 2.5rem;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+  max-width: 860px;
+}
+
+/* ===== TÍTULO PRINCIPAL Y SUBTÍTULOS ===== */
+h1, h2, h3, h4, .post-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.post-title {
+  color: var(--color-titulo);
+  font-size: 2.3rem;
+  line-height: 1.2;
+}
+
+.post-content h2 {
+  color: var(--color-acento);
+  font-size: 1.6rem;
+  margin-top: 2.2rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.post-content h3 {
+  color: #334155;
+  font-size: 1.25rem;
+  margin-top: 1.6rem;
+  font-weight: 700;
+}
+
+/* ===== ENLACES, CITAS Y TABLAS ===== */
+a {
+  color: var(--color-acento);
+}
+
+blockquote {
+  background-color: #eff6ff;
+  border-left: 4px solid var(--color-acento);
+  color: #1e3a8a;
+  padding: 1rem 1.25rem;
+  border-radius: 0 8px 8px 0;
+  font-style: normal;
+}
+
+table {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+}
+
+table th {
+  background-color: #0f172a;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+.site-footer {
+  background-color: #ffffff;
+  border-top: 1px solid #e2e8f0;
+}
+
+/* Ajuste para móviles */
+@media screen and (max-width: 600px) {
+  .page-content .wrapper {
+    padding: 1.25rem;
+    border-radius: 0;
+  }
+}

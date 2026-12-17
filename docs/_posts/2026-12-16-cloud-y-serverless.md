@@ -8,7 +8,7 @@ categories: [IAW, Cloud]
 tags: [cloud, serverless, faas, baas, aws-lambda, cloudflare-workers]
 ---
 
-*Bloque 5 (Parte 1/3) · Computación en la nube, FaaS, BaaS y arquitectura con funciones gestionadas*
+Computación en la nube, FaaS, BaaS y arquitectura con funciones gestionadas*
 
 ---
 
